@@ -1,0 +1,3 @@
+If you have an eclipse project which is based on one of your other projects, you most likely have similar contents in the target definition files. When you are changing dependencies here, you often have to change them in both files.
+
+Overtarget lets you define your dependencies in textual .tmodel file. Every change is directly compiled into a standard .target file. Similar to inheritance of classes you can create another .tmodel file for some other project and derive from the previous one. This way you only have to specify the changes such as added, changed or removed dependencies. All other dependencies are inherited and compiled into the local .target file.
