@@ -8,8 +8,8 @@ What requirements are needed?
 
 -Java Development Kit (JDK) 8   
 -Eclipse Oxygen or newer   
- -Including Checkstyle   
- -Including Spotbugs   
- -Including M2E   
+   -Including Checkstyle   
+   -Including Spotbugs   
+   -Including M2E   
 -Maven 3   
 -Windows 7 or Linux Computer   
