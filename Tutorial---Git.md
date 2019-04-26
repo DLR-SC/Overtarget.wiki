@@ -1,7 +1,7 @@
 Welcome to the Overtarget Tutorial.
 
 At first be sure that you have read which Requirements are needed and prepare your Eclipse like that.
-You find it here https://github.com/DLR-SC/Overtarget/wiki/Start
+You find it here https://github.com/DLR-SC/Overtarget/wiki
 
 Well Done, now we have to import the project into Eclipse. You start with making git repository visible in the Eclipse 
 view. 'Window -> Show View -> Other... -> Git -> Git Repositories'.
