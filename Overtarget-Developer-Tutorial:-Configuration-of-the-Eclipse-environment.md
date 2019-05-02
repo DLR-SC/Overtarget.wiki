@@ -1,4 +1,4 @@
-Welcome to the Overtarget Tutorial.
+Welcome to the Developer Tutorial.
 
 At first be sure that you have read which Requirements are needed and prepare your Eclipse like that.
 You find it here https://github.com/DLR-SC/Overtarget/wiki
