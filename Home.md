@@ -1,4 +1,4 @@
-# Pages on this Wiki
+## Pages on this Wiki
 * [Why use Overtarget](https://github.com/DLR-SC/Overtarget/wiki/Why-use-Overtarget)   
 * [General Overtarget Information](https://github.com/DLR-SC/Overtarget/wiki/Overtarget-Wiki)
 
